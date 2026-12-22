@@ -1,6 +1,6 @@
 # AI Agent Skills
 
-A portable bundle of [Agent Skills](https://agentskills.io) for AWS and infrastructure work. The same `SKILL.md` folders work in OpenCode, Claude Code, Codex, and other agents that follow the open standard.
+A portable bundle of [Agent Skills](https://agentskills.io) for AWS infrastructure, Terraform, GitOps, code hosting, and SRE operations. The same `SKILL.md` folders work in OpenCode, Claude Code, Codex, and other agents that follow the open standard.
 
 ## Contents
 
@@ -11,7 +11,13 @@ ai-agent-skill/
     ├── aws-ecs/          # ECS task definitions, services, Fargate/EC2, ALB, autoscaling, debugging
     ├── aws-eks/          # EKS clusters, node groups, IRSA/Pod Identity, add-ons, ingress, GitOps
     ├── terraform/        # init/plan/apply, state/backends, modules, imports, drift, safety
-    └── gitops-argocd/    # Argo CD Applications/AppProjects/ApplicationSets, sync waves, CI promotion
+    ├── gitops-argocd/    # Argo CD Applications/AppProjects/ApplicationSets, sync waves, CI promotion
+    ├── github/           # repos, issues, PRs, reviews, Actions, releases, rulesets, security
+    ├── gitlab/           # projects, MRs, issues, CI/CD, runners, environments, releases, registry
+    ├── kubernetes/       # workloads, probes, resources, networking, storage, RBAC, kubectl debugging
+    ├── observability/    # Prometheus/PromQL, Grafana, logs, traces, SLOs, alerting
+    ├── incident-response/# severity, triage/mitigation, comms, on-call handoffs, postmortems
+    └── linux-troubleshooting/ # CPU, memory, disk, I/O, network/DNS, processes, systemd
 ```
 
 Each skill is a directory with a `SKILL.md` plus a `references/` folder that is loaded only when needed.
@@ -22,6 +28,12 @@ Each skill is a directory with a `SKILL.md` plus a `references/` folder that is 
 | `aws-eks` | Provisioning and operating EKS, IAM/IRSA/Pod Identity, add-ons, networking, upgrades |
 | `terraform` | Writing/reviewing Terraform or OpenTofu, state, modules, imports, drift, safe applies |
 | `gitops-argocd` | GitOps design with Argo CD, app-of-apps, sync policies, drift and rollback |
+| `github` | Pull requests, reviews, Actions CI, releases, branch protection, `gh` CLI |
+| `gitlab` | Merge requests, `.gitlab-ci.yml`, runners, environments, releases, `glab` CLI |
+| `kubernetes` | Workloads, probes, resources, Services/Ingress, storage, RBAC, `kubectl` debugging |
+| `observability` | PromQL, Grafana dashboards, logs/traces, SLOs, burn-rate alerting, Alertmanager |
+| `incident-response` | Severity levels, triage and mitigation, status comms, handoffs, postmortems |
+| `linux-troubleshooting` | CPU/memory/disk/I/O/network/DNS diagnosis, systemd, processes, signals |
 
 ## How skills work
 
