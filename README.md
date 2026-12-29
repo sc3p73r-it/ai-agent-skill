@@ -1,6 +1,6 @@
 # AI Agent Skills
 
-A portable bundle of [Agent Skills](https://agentskills.io) for AWS infrastructure, Terraform, GitOps, code hosting, and SRE operations. The same `SKILL.md` folders work in OpenCode, Claude Code, Codex, and other agents that follow the open standard.
+A portable bundle of [Agent Skills](https://agentskills.io) for AWS infrastructure, Terraform, GitOps, code hosting, SRE operations, and read-only code explanation/review. The same `SKILL.md` folders work in OpenCode, Claude Code, Codex, and other agents that follow the open standard.
 
 ## Contents
 
@@ -8,6 +8,9 @@ A portable bundle of [Agent Skills](https://agentskills.io) for AWS infrastructu
 ai-agent-skill/
 ├── README.md
 └── skills/
+    ├── aws-architecture-diagram/ # draw.io AWS architecture diagrams with verified icons and layouts
+    ├── code-explanation/ # read-only walkthroughs of codebases, flows, modules, architecture, diffs
+    ├── code-review/      # read-only review of PRs/MRs/diffs: bugs, security, performance, tests
     ├── aws-ecs/          # ECS task definitions, services, Fargate/EC2, ALB, autoscaling, debugging
     ├── aws-eks/          # EKS clusters, node groups, IRSA/Pod Identity, add-ons, ingress, GitOps
     ├── terraform/        # init/plan/apply, state/backends, modules, imports, drift, safety
@@ -24,6 +27,9 @@ Each skill is a directory with a `SKILL.md` plus a `references/` folder that is 
 
 | Skill | Use it for |
 | --- | --- |
+| `aws-architecture-diagram` | Creating AWS architecture diagrams as editable `.drawio` files with verified AWS4/3D icons, clean layout rules, and PNG/SVG/PDF export |
+| `code-explanation` | Explaining code, flows, modules, and diffs **without changing files** (read-only) |
+| `code-review` | Reviewing PRs/MRs/diffs for bugs, security, performance, and missing tests (read-only) |
 | `aws-ecs` | ECS/Fargate deployments, task definitions, services, load balancers, troubleshooting |
 | `aws-eks` | Provisioning and operating EKS, IAM/IRSA/Pod Identity, add-ons, networking, upgrades |
 | `terraform` | Writing/reviewing Terraform or OpenTofu, state, modules, imports, drift, safe applies |
